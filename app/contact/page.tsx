@@ -50,6 +50,13 @@ const contactInfo = [
     color: "purple",
   },
   {
+    icon: Mail,
+    title: "Email Us",
+    content: "Info@econestsolutions.co.in",
+    description: "Send us an email",
+    color: "green",
+  },
+  {
     icon: Clock,
     title: "Business Hours",
     content: "Mon - Fri: 8:00 AM - 6:00 PM",
@@ -109,7 +116,7 @@ export default function ContactPage() {
             variants={staggerContainer}
             initial="initial"
             animate="animate"
-            className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
+            className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
             {contactInfo.map((info, index) => (
               <motion.div key={index} variants={fadeInUp}>
                 <Card className="h-full hover:shadow-xl transition-all duration-300 border-0 shadow-lg group">

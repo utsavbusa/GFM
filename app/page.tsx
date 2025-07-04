@@ -349,7 +349,7 @@ export default function EcoNestSolutions() {
 
                   <div className="space-y-3 mb-6">
                     {[
-                      "NSF/ANSI 61 Certified",
+                      "ISO Certified",
                       "Extended Filter Life",
                       "Superior Backwash Efficiency",
                       "Environmentally Sustainable",
@@ -462,7 +462,7 @@ export default function EcoNestSolutions() {
 
                   <div className="space-y-3 mb-6">
                     {[
-                      "NSF/ANSI 61 Certified",
+                      "ISO Certified",
                       "Extended Filter Life",
                       "Superior Backwash Efficiency",
                       "Environmentally Sustainable",
@@ -504,7 +504,7 @@ export default function EcoNestSolutions() {
               <div className="grid grid-cols-2 gap-6 mb-8">
                 {[
                   { number: "500+", label: "Projects Delivered" },
-                  { number: "50+", label: "Countries Served" },
+                  { number: "100+", label: "Clients Served" },
                   { number: "15+", label: "Years Experience" },
                   { number: "24/7", label: "Support Available" },
                 ].map((stat, index) => (
@@ -610,6 +610,12 @@ export default function EcoNestSolutions() {
                   title: "Visit Us",
                   content: "Street-6 Block-96, Kalawad Road, B/H Nill Da Dhaba Ruda No.1, Rajkot - 360 005",
                   description: "Schedule a facility tour",
+                },
+                {
+                  icon: Mail,
+                  title: "Email Us",
+                  content: "Info@econestsolutions.co.in",
+                  description: "Send us an email",
                 },
                 {
                   icon: Clock,
