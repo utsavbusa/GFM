@@ -23,6 +23,7 @@ import Image from "next/image";
 import Navigation from "./components/navigation";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import ContactFormComponent from "./components/contact-form";
 
 const fadeInUp = {
   initial: { opacity: 0, y: 60 },
@@ -489,7 +490,7 @@ export default function EcoNestSolutions() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}>
-              <Badge className="mb-4 bg-blue-100 text-blue-700">About EcoNest</Badge>
+              <Badge className="mb-4 bg-blue-100 text-blue-700 hover:bg-blue-200 hover:text-blue-800">About GFM</Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
                 <span className="bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
                   Leading Innovation in Water Treatment
@@ -540,7 +541,7 @@ export default function EcoNestSolutions() {
                     className="rounded-xl shadow-lg"
                   />
                   <Image
-                    src="/images/water-treatment-2.jpg"
+                    src="/images/About-2.webp"
                     alt="Circular Water Treatment Tanks"
                     width={300}
                     height={200}
@@ -549,14 +550,14 @@ export default function EcoNestSolutions() {
                 </motion.div>
                 <motion.div whileHover={{ scale: 1.05 }} className="space-y-4 pt-8">
                   <Image
-                    src="/images/water-treatment-3.jpg"
+                    src="/images/About-3.webp"
                     alt="Industrial Water Treatment Infrastructure"
                     width={300}
                     height={200}
                     className="rounded-xl shadow-lg"
                   />
                   <Image
-                    src="/images/water-treatment-4.jpg"
+                    src="/images/About-4.webp"
                     alt="Large Scale Water Treatment Facility"
                     width={300}
                     height={250}
@@ -641,56 +642,7 @@ export default function EcoNestSolutions() {
               ))}
             </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.8 }}
-              viewport={{ once: true }}>
-              <Card className="shadow-xl border-0">
-                <CardContent className="p-8">
-                  <h3 className="text-2xl font-bold mb-6 text-gray-800">Request a Quote</h3>
-                  <form className="space-y-6">
-                    <div className="grid grid-cols-2 gap-4">
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">First Name</label>
-                        <input
-                          type="text"
-                          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                          placeholder="John"
-                        />
-                      </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
-                        <input
-                          type="text"
-                          className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                          placeholder="Doe"
-                        />
-                      </div>
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">Email</label>
-                      <input
-                        type="email"
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                        placeholder="john@example.com"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-2">Message</label>
-                      <textarea
-                        rows={4}
-                        className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                        placeholder="Tell us about your project requirements..."
-                      />
-                    </div>
-                    <Button className="w-full bg-gradient-to-r from-blue-600 to-green-600 hover:from-blue-700 hover:to-green-700 text-white py-6 text-lg">
-                      Send Message
-                    </Button>
-                  </form>
-                </CardContent>
-              </Card>
-            </motion.div>
+            <ContactFormComponent />
           </div>
         </div>
       </section>
