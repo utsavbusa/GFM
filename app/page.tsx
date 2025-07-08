@@ -118,11 +118,11 @@ export default function EcoNestSolutions() {
                 transition={{ delay: 0.9, duration: 0.6 }}
                 className="flex items-center space-x-8 pt-8">
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-blue-600">500+</div>
+                  <div className="text-3xl font-bold text-blue-600">50+</div>
                   <div className="text-sm text-gray-600">Projects Completed</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-3xl font-bold text-green-600">15+</div>
+                  <div className="text-3xl font-bold text-green-600">5+</div>
                   <div className="text-sm text-gray-600">Years Experience</div>
                 </div>
                 <div className="text-center">
@@ -395,7 +395,7 @@ export default function EcoNestSolutions() {
                       <div className="text-sm text-gray-600">Particle Size</div>
                     </div>
                     <div className="bg-blue-50 p-4 rounded-lg">
-                      <div className="text-2xl font-bold text-blue-600">10+ Years</div>
+                      <div className="text-2xl font-bold text-blue-600">5+ Years</div>
                       <div className="text-sm text-gray-600">Service Life</div>
                     </div>
                   </div>
@@ -496,16 +496,16 @@ export default function EcoNestSolutions() {
                 </span>
               </h2>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                With over 15 years of expertise in water treatment technology, GFM has established itself as a trusted
+                With over 5 years of expertise in water treatment technology, GFM has established itself as a trusted
                 partner for sustainable water management. Our certified glass filter media and innovative treatment
                 systems have transformed water quality for clients across the globe.
               </p>
 
               <div className="grid grid-cols-2 gap-6 mb-8">
                 {[
-                  { number: "500+", label: "Projects Delivered" },
-                  { number: "100+", label: "Clients Served" },
-                  { number: "15+", label: "Years Experience" },
+                  { number: "50+", label: "Projects Delivered" },
+                  { number: "50+", label: "Clients Served" },
+                  { number: "5+", label: "Years Experience" },
                   { number: "24/7", label: "Support Available" },
                 ].map((stat, index) => (
                   <motion.div

@@ -230,8 +230,8 @@ export default function ContactPage() {
                   <h3 className="text-xl font-bold mb-4 text-gray-800">Why Choose GFM?</h3>
                   <div className="space-y-3">
                     {[
-                      "15+ years of industry expertise",
-                      "500+ successful projects completed",
+                      "5+ years of industry expertise",
+                      "50+ successful projects completed",
                       "24/7 technical support available",
                       "Certified and tested products",
                       "Sustainable and eco-friendly solutions",

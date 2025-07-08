@@ -17,12 +17,12 @@ const downloadSections = [
     pdfName: "GFM Technical Data Sheet.pdf",
   },
   {
-    title: "GFM Catalog",
+    title: "GFM Brochure",
     icon: Award,
     color: "green",
-    items: ["GFM Catalog"],
-    pdfFile: "/docs/GFM Catalog.pdf",
-    pdfName: "GFM Catalog.pdf",
+    items: ["GFM Brochure"],
+    pdfFile: "/docs/GFM Brochure.pdf",
+    pdfName: "GFM Brochure.pdf",
   },
 ];
 
