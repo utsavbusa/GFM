@@ -56,10 +56,6 @@ const generateEmailContent = (data) => {
       </head>
       <body>
         <div class="email-container">
-          <!-- Header with Logo --> 
-          <div class="header">
-            <img src="/images/gfm-logo.png" alt="Company Logo" />
-          </div>
           
           <!-- Content -->
           <div class="content">
