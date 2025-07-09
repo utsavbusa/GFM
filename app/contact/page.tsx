@@ -183,6 +183,7 @@ export default function ContactPage() {
               </Card>
 
               {/* Emergency Contact */}
+
               <Card className="border-0 shadow-lg bg-gradient-to-r from-red-50 to-orange-50 border-l-4 border-red-500">
                 <CardContent className="p-6">
                   <h3 className="text-xl font-bold mb-2 text-red-700">Emergency Support</h3>
