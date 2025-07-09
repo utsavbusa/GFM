@@ -609,7 +609,8 @@ export default function EcoNestSolutions() {
                 {
                   icon: MapPin,
                   title: "Visit Us",
-                  content: "Street-6 Block-96, Kalawad Road, B/H Nill Da Dhaba Ruda No.1, Rajkot - 360 005",
+                  content:
+                    "Econest Solutions, Street-6 Block-96, Kalawad Road, B/H Nill Da Dhaba Ruda No.1, Rajkot - 360 005",
                   description: "Schedule a facility tour",
                 },
                 {
