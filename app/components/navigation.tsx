@@ -55,7 +55,7 @@ export default function Navigation() {
               width={100}
               height={100}
               onClick={() => router.push("/")}
-              className="object-contain w-24 h-fit"
+              className="object-contain w-24 md:w-32 h-fit"
               priority
             />
           </motion.div>
