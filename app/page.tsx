@@ -531,7 +531,7 @@ export default function EcoNestSolutions() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
               className="relative">
-              <div className="grid grid-cols-2 gap-4">
+              <div className="flex items-center justify-center gap-4">
                 <motion.div whileHover={{ scale: 1.05 }} className="space-y-4">
                   <Image
                     src="/images/water-treatment-1.jpg"
@@ -548,7 +548,7 @@ export default function EcoNestSolutions() {
                     className="rounded-xl shadow-lg"
                   />
                 </motion.div>
-                <motion.div whileHover={{ scale: 1.05 }} className="space-y-4 pt-8">
+                {/* <motion.div whileHover={{ scale: 1.05 }} className="space-y-4 pt-8">
                   <Image
                     src="/images/About-3.webp"
                     alt="Industrial Water Treatment Infrastructure"
@@ -563,7 +563,7 @@ export default function EcoNestSolutions() {
                     height={250}
                     className="rounded-xl shadow-lg"
                   />
-                </motion.div>
+                </motion.div> */}
               </div>
             </motion.div>
           </div>
